@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "app": "scaffold-drill",
+  "version": "0.1.0",
+  "release_date": "2026-12-02",
+  "channel": "stable",
+  "changelog": {
+    "added": [
+      "首个版本：接入自升级体系（GitHub/Gitee 双源清单竞速 + SHA-256 强制校验）"
+    ],
+    "changed": [],
+    "fixed": [],
+    "removed": []
+  },
+  "packages": [
+    {
+      "name": "scaffold-drill-0.1.0.zip",
+      "kind": "portable",
+      "os": "win-x64",
+      "size": 886,
+      "sha256": "1210d8f8f51c5f376a6b57204fa9f3ed8225fb0098aa75547f56a417210ed2ba",
+      "urls": [
+        "https://github.com/LSR-Update/scaffold-drill-Release/releases/download/v0.1.0/scaffold-drill-0.1.0.zip"
+      ],
+      "manual": "https://github.com/LSR-Update/scaffold-drill-Release/releases/latest"
+    },
+    {
+      "name": "scaffold-drill-setup-0.1.0.exe",
+      "kind": "installer",
+      "os": "win-x64",
+      "size": 83504,
+      "sha256": "b3ec552841c3ca4bf19ad0bb301e9a24401232d75f239ef349f2b021ec63f1a5",
+      "urls": [
+        "https://github.com/LSR-Update/scaffold-drill-Release/releases/download/v0.1.0/scaffold-drill-setup-0.1.0.exe"
+      ],
+      "manual": "https://github.com/LSR-Update/scaffold-drill-Release/releases/latest"
+    }
+  ],
+  "intranet": {
+    "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\scaffold-drill",
+    "packages": [
+      "scaffold-drill-0.1.0.zip",
+      "scaffold-drill-setup-0.1.0.exe"
+    ]
+  }
+}
